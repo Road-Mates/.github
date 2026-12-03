@@ -28,9 +28,9 @@ get a real human coach who's been there, and put money on finishing.
 
 ### Open source
 
-| Repository | What it is |
-|---|---|
-| [**open-career-roadmaps**](https://github.com/Road-Mates/open-career-roadmaps) | 175 career roadmaps and 1,026 phases, each with the proof that shows it's done and hand-picked free resources. Open data under CC BY 4.0. [Browse the site →](https://road-mates.github.io/open-career-roadmaps/) |
+**[open-career-roadmaps](https://github.com/Road-Mates/open-career-roadmaps)**: 175 career roadmaps and 1,026 phases, each with the
+proof that shows it's done and hand-picked free resources. Open data under CC BY 4.0.
+[Browse the site →](https://road-mates.github.io/open-career-roadmaps/)
 
 ### Get in touch
 
