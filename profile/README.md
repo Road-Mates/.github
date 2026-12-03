@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=org-profile"><img src="road-mates-logo.png" width="96" alt="Road Mates logo"></a>
+  <a href="https://roadmates.co/?utm_source=github&utm_medium=referral&utm_campaign=org-profile"><img src="road-mates-mark.png" width="112" alt="Road Mates"></a>
 </p>
 
 <h1 align="center">Road Mates</h1>
