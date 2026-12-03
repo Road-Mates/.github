@@ -7,7 +7,7 @@
 <p align="center"><b>The community coaching network for big life goals.</b></p>
 
 <p align="center">
-Pick a goal, walk a proven road with people chasing the same thing,<br>
+Pick a goal, walk a proven road with people chasing the same thing,
 get a real human coach who's been there, and put money on finishing.
 </p>
 
